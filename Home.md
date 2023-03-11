@@ -1,17 +1,23 @@
 # About Ontology-to-JaCaMo_and_Dialogflow
-Having a tool that enables agents to communicate through Dialogflow (Dial4JaCa), together with the tool which is responsible of making queries on the Ontology file (Onto4JaCa), provides an infrastructure capable of reasoning on what the system knows as a wise agent,
-before answering to the user.
+Having a tool that enables agents to communicate through Dialogflow ([Dial4JaCa](https://github.com/smart-pucrs/Dial4JaCa)), together with the tool which is responsible of making queries on the Ontology file (Onto4JaCa), provides an infrastructure capable of reasoning on what the system knows as a wise agent, before answering to the user.
 
 By translating the requests and responses for the two parties, Dial4JaCa works as a bridge between a chatbot and an expert system. But a lot of hand made encoding is required to make all the components (intents, plans of triggers) of these two parties consistent.
 
-This is time consuming and raises the risk of errors, being entirely manual. Automatizing
-some of these manual steps is the goal of Ontology-to-JaCaMo_and_Dialogflow.
+This is time consuming and raises the risk of errors, being entirely manual. Automatising some of these manual steps is the goal of Ontology-to-JaCaMo_and_Dialogflow.
 
 The proposed tool, is responsible of reading the **customised domain-specific ontology**, and of generating the files (**jason agent file and zip file**) to feed the parties.
 
-
 # Tools and set-ups
-Any developer intending to create a reasoning chatbot utilizing Ontology-to-JaCaMo_and_Dialogflow to make the development robust, needs to use the tools below in sequential order:
+
+* Ontology-to-JaCaMo_and_Dialogflow is implemented in Java language using Eclipse Version 2021-12, and gradle as the builder.
+
+* After installing the jason plugin for Eclipse, [JaCaMo](https://github.com/jacamo-lang/jacamo), Jade, owlapi, and other repositories should be introduced to the build.gradle file in order to develop a MAS system in JaCaMo, which is responsible of reasoning on the Dialogflow requests.
+
+* The ontology is developed in Desktop Protégé 5.5.0, and Dialogflow ES is the platform to build the chatbot agent.
+
+* ngork is used to generate a forwarding URL in order to connect to the local web service.
+
+Thus, Any developer intending to create a reasoning chatbot utilizing Ontology-to-JaCaMo_and_Dialogflow to make the development robust, needs to use the tools below in sequential order:
 
 1. Protégé to make the ontology.
 
@@ -20,8 +26,6 @@ Any developer intending to create a reasoning chatbot utilizing Ontology-to-JaCa
 3. Dialogflow to complete chatbot.
 
 4. JaCaMo (that uses Dial4JaCa and Onto4JaCa) to complete the agents.
-
-To set up JaCaMo, 
 
 # Use the generator
 ## Execute
@@ -78,7 +82,8 @@ The developer only needs to provide details for the webhook service in the form 
 Once the agent is saved, the response request message transfer is enabled for the intents with fulfillment option on.
 
 ### Agents development
-donnaMAMi.asl file is imported into a JaCaMo project called donnaMAMi-reasoning, edited according to the communication_sample_agent.
+donnaMAMi.asl file is imported into a JaCaMo project called donnaMAMi-reasoning, edited according to the [sample_agent](https://github.com/smart-pucrs/Dial4JaCa/blob/master/src/agt/sample_agent.asl).
 
 ### The output
+
 
