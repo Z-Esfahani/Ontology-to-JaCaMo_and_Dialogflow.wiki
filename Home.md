@@ -7,7 +7,7 @@ This is time consuming and raises the risk of errors, being entirely manual. Aut
 
 The proposed tool, is responsible of reading the **customised domain-specific ontology**, and of generating the files (**jason agent file and zip file**) to feed the parties.
 
-# Tools and set-ups
+# Tools and setup
 
 * Ontology-to-JaCaMo_and_Dialogflow is implemented in Java language using Eclipse Version 2021-12, and gradle as the builder.
 
