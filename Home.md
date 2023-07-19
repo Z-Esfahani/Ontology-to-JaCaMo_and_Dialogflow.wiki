@@ -59,6 +59,8 @@ After making a list of Intents, Entities, Training phrases, Responses, and Entit
  
 <img width="188" alt="OntologyStructureClasses" src="https://user-images.githubusercontent.com/92604734/224518911-371d2d6a-b3e8-4d57-9d6e-6108e71ca4f6.png">
 
+In order to reuse the existing ontologies, by joining, the developer has to make sure that the new ontology still conforms to the above-mentioned structure by encapsulating the information of the existing ontology inside the Entities Class as a subclass. Additionally, After creating the other required classes for Ontology-to-JaCaMo_and_Dialogflow to perform (Intents, Training phrases, ...), the relations between "Entities" and other classes should be defined (Object property: has-entity).
+
 2. make individuals **inside** each intent class. These individuals may represent subcategories of their class, and their only use is enabling the developer to relate them with training phrases through the property has-training.
 
 3. while creating the ontology, we are **not allowed** to insert an entity in capital letters if that entity is supposed to take part in a JaCaMo agent’s comparison statement in which the other value comes from a Dialogflow request.
